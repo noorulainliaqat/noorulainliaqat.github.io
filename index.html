@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Noor Ul Ain Liaqat</title>
+<meta name="claude:search" content="Personal academic website and online CV of a computer science researcher working on large language models, misinformation and computational social science. Visitors explore an interactive network from her thesis, read about publications, research interests, education, work and hobbies, and open papers. Deep plum and white, with a bookish serif. Also: researcher homepage, portfolio, resume.">
+<meta name="description" content="Noor Ul Ain Liaqat, computer science researcher: LLM hallucination and reliability, misinformation, and computational social science.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a0f1f);--ink:light-dark(#24142b,#f1e8f3);--soft:light-dark(#655570,#bfadc6);--field:light-dark(#f1e6f3,#28182f);--line:light-dark(#d9c9de,#49334f);--link:light-dark(#8a1f52,#ff9fbe);--plum:light-dark(#321a3c,#120916);--on:#f8eefa;--coral:#ff7a66}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,42px);margin-bottom:28px}h3{font-size:21px;line-height:1.25}
+p{margin:0 0 12px;max-width:66ch}a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.band{padding:clamp(44px,6vw,80px) max(5vw,18px)}.in{max-width:1180px;margin:auto}.soft{color:var(--soft)}.field{background:var(--field)}
+button{font:inherit;cursor:pointer}ul{margin:0;padding:0;list-style:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--plum);padding:0 max(5vw,18px)}
+nav div{max-width:1180px;margin:auto;display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--on);text-decoration:none;white-space:nowrap;flex:none;line-height:48px;font-size:16px}nav a:hover{text-decoration:underline}
+.hero{background:var(--plum);color:var(--on);padding-top:clamp(20px,3vw,44px)}
+.hero a{color:#ffc3d3}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+h1{font-size:clamp(38px,5.4vw,60px);line-height:1.04;margin-bottom:20px}
+.lead{font-size:clamp(18px,1.9vw,21px);line-height:1.5}
+.topics{columns:2;column-gap:28px;font-size:17px;line-height:1.35;margin-top:18px}.topics li{break-inside:avoid;padding:5px 0 5px 16px;position:relative}.topics li::before{content:"";position:absolute;left:0;top:.82em;width:6px;height:6px;border-radius:50%;background:var(--coral)}
+@media(max-width:900px){.topics{columns:1}}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.act a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid #a888b2;border-radius:4px;text-decoration:none;color:var(--on)}
+.act a:first-child{background:var(--coral);border-color:var(--coral);color:#2a0f16;font-weight:600}.act a:hover{border-color:#fff}
+figure{margin:0}.net{position:relative;aspect-ratio:1/.95}canvas{width:100%;height:100%;display:block}
+.net span{position:absolute;left:32%;top:-1%;font-size:15px;line-height:1.25;color:#ffc0b5;white-space:nowrap}
+.keys{display:flex;flex-wrap:wrap;gap:2px 4px;margin:10px 0 6px}
+.keys button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 10px;background:none;border:1px solid transparent;border-radius:4px;color:var(--on);font-size:15px}
+.keys button[aria-pressed=true]{border-color:#cdb2d6}.keys i{width:11px;height:11px;border-radius:50%}
+figcaption{font-size:15px;line-height:1.45;color:#dccbe2;min-height:6em}
+@media(max-width:660px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav aria-label="Main"><div><a href="#research">Research</a><a href="#publications">Publications</a><a href="#thesis">Thesis</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#interests">Interests</a><a href="#contact">Contact</a></div></nav>
+<header class="band hero"><div class="in">
+<div>
+<h1>Noor Ul Ain Liaqat</h1>
+<p class="lead">I am a computer science researcher in Islamabad, Pakistan. I study when large language models can be trusted, and I use them to understand politics and misinformation online.</p>
+<p class="lead">My work sits where computation meets politics.</p>
+<ul class="topics" aria-label="Research interests"><li>Computational social science</li><li>Large language models</li><li>Reliable and trustworthy LLMs</li><li>Hallucination and credibility</li><li>Misinformation and political discourse</li><li>Uncertainty estimation and verification</li><li>Agentic AI and LLM agents</li><li>Continual learning and model adaptation</li><li>Evaluation of LLM pipelines</li></ul>
+<div class="act"><a href="Liaqat_MSc_Thesis.pdf" target="_blank">Read my thesis</a><a href="#publications">See my papers</a><a href="#contact">Get in touch</a></div>
+</div>
+<figure>
+<div class="net"><canvas id="net" role="img" aria-label="Network of 2,723 Bluesky accounts in six coloured communities. Four large communities form one mass; a small opposing community sits apart at the top left."></canvas><span>Small opposing community</span></div>
+<div class="keys" id="keys" role="group" aria-label="Highlight a community"></div>
+<figcaption id="cap" aria-live="polite"></figcaption>
+</figure>
+</div></header>
+
+<style>
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}
+.themes h3{font-size:24px;margin-bottom:10px}.themes p{margin-bottom:8px}
+@media(max-width:620px){.themes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research"><div class="in">
+<h2>What I work on</h2>
+<div class="themes">
+<div><h3>Hallucination and reliability in LLMs</h3><p>When can a model’s output be trusted? I look at hallucination, at models that accept a false premise, and at when they should abstain. I am also interested in uncertainty estimation, verification and how LLM pipelines are evaluated.</p><p><a href="#nust">Research at NUST</a></p></div>
+<div><h3>Misinformation and credibility</h3><p>What makes a misleading post travel? My work on Bluesky finds that whether a post is shared at all and how far it then spreads are separate processes, both shaped by source credibility and political community.</p><p><a href="#p2">Paper on misinformation engagement</a></p></div>
+<div><h3>Politics and computational social science</h3><p>I combine stance detection, topic modelling and network analysis to study political discourse, polarization and elections on social media.</p><p><a href="#thesis">MSc thesis on the New York mayoral election</a></p></div>
+<div><h3>Continual learning and LLM agents</h3><p>How can models adapt and keep learning after training without forgetting what they knew? This includes memory-enhanced adaptation and agentic architectures.</p><p><a href="#p1">Systematic review</a></p></div>
+</div></div></section>
+
+<style>
+.pub{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:6px 32px;padding:24px 0;border-top:1px solid var(--line)}.pub:last-child{padding-bottom:0}
+.pub h3{margin-bottom:6px}.pub b{font-weight:600}.st{font-weight:600}
+.lk{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center}.lk a{line-height:44px}.lk button{min-height:44px;background:none;border:0;padding:0;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:620px){.pub{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band field" id="publications"><div class="in">
+<h2>Publications</h2>
+<article class="pub" id="p1"><div class="st">Published, 2026</div><div><h3>Real-Time Adaptation and Continuous Learning in LLMs: A Systematic Review</h3>
+<p><b>N. U. A. Liaqat</b>, M. Wasim</p><p class="soft">2026 International Conference on Information Science and Communication Technology (ICISCT), IEEE, pp. 1–5.</p>
+<p>Finds a shift towards continual-learning frameworks, memory-enhanced adaptation and agent-based architectures. Catastrophic forgetting, scalability and real-time evaluation benchmarks remain open problems.</p>
+<div class="lk"><a href="https://doi.org/10.1109/ICISCT67740.2026.11576484">Paper on IEEE Xplore</a><button id="bib">Copy BibTeX</button></div></div></article>
+<article class="pub" id="p2"><div class="st">Accepted, 2026</div><div><h3>Modeling Zero-Inflated Misinformation Engagement: A Comparison of Count Regression Approaches on Bluesky</h3>
+<p><b>N. U. A. Liaqat</b>, U. M. Butt</p><p class="soft">23rd International Conference on Frontiers of Information Technology (FIT), IEEE.</p>
+<p>Compares Poisson, hurdle and zero-inflated models of repost counts, separating whether a post is shared from how far it spreads.</p></div></article>
+<article class="pub"><div class="st">Accepted, 2026</div><div><h3>HW-STGformer: A Holt-Winters Spatio-Temporal Graph Transformer Framework for Crime Forecasting via Residual Fusion</h3>
+<p>K. Azeem, <b>N. U. A. Liaqat</b>, U. M. Butt</p><p class="soft">23rd International Conference on Frontiers of Information Technology (FIT), IEEE.</p>
+<p>A hybrid of Holt-Winters and a graph transformer for spatio-temporal forecasting, tested against deep-learning baselines with ablation and feature-importance analyses.</p></div></article>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.ttl{font:500 clamp(22px,2.6vw,28px)/1.25 Literata,Georgia,serif;margin-bottom:14px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin:0 0 34px}.nums b{display:block;font:500 clamp(32px,4.4vw,46px)/1 Literata,Georgia,serif;margin-bottom:6px}.nums .hot b{color:light-dark(#c23a27,#ff8d7b)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 3em;gap:0 10px;align-items:center;margin-top:10px}.bar span{grid-column:1/-1;font-size:15px}.bar i{display:block;height:16px;background:light-dark(#b394bd,#78588a)}.bar.hot i{background:var(--coral)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;background:var(--coral);color:#2a0f16;font-weight:600;border-radius:4px;text-decoration:none;margin:8px 0 14px}
+.ch{display:flex;flex-wrap:wrap;gap:0 20px}.ch a{line-height:44px}
+@media(max-width:620px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="thesis"><div class="in">
+<h2>MSc thesis: one-sided, not polarized</h2>
+<div class="two"><div>
+<p class="ttl">Mapping Political Discourse and Audience Polarization on Bluesky During the 2025 New York City Mayoral Election</p>
+<p class="soft">An integrated analysis of LLM-based stance detection, topic dynamics and network polarization. University of Management and Technology, 2025–2026. Supervised by Dr Umair Muneer Butt and <a href="https://nulondon.ac.uk/faculty/anees-baqir">Dr Anees Baqir</a> (Northeastern University London).</p>
+<p>Online communities are often read as opposing political camps. This thesis asks whether they are. It joins topic modelling, stance detection towards Zohran Mamdani and a network of reposted accounts, over 18 months of posts.</p>
+<p>The communities turned out to differ mainly by topic. Opposition was organized but small, and gathered at the edge of the network around the Israel–Palestine conflict. These estimates describe discussion on Bluesky, not opinion among New York voters.</p>
+<a class="btn" href="Liaqat_MSc_Thesis.pdf" target="_blank">Read the full thesis (PDF, 98 pages)</a>
+<div class="ch"><a href="Liaqat_MSc_Thesis.pdf#page=2" target="_blank">Abstract</a><a href="Liaqat_MSc_Thesis.pdf#page=25" target="_blank">Methodology</a><a href="Liaqat_MSc_Thesis.pdf#page=41" target="_blank">Results</a><a href="Liaqat_MSc_Thesis.pdf#page=66" target="_blank">Discussion</a><a href="Liaqat_MSc_Thesis.pdf#page=75" target="_blank">Conclusion</a></div>
+</div><div>
+<div class="nums"><div><b>732,430</b>posts in the cleaned corpus</div><div><b>1,800</b>posts annotated by hand</div><div><b>41.8%</b>of posts about Mamdani supported him (95% interval 37.6–46.0)</div><div class="hot"><b>4.2%</b>opposed him (95% interval 2.0–6.4)</div></div>
+<h3>Prompting alone was not enough</h3><p class="soft" style="margin-top:6px">Llama 3.1 8B, stance detection, test macro-F1</p>
+<div id="bars"></div>
+</div></div></div></section>
+
+<style>
+.job{padding:22px 0;border-top:1px solid var(--line)}.job h3{margin-bottom:3px}.job ul{margin-top:8px}.job li{padding-left:18px;position:relative;max-width:64ch;margin-bottom:4px}.job li::before{content:"";position:absolute;left:2px;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--coral)}
+.sub{font:500 25px/1.2 Literata,Georgia,serif;margin:0 0 18px}.skills div{padding:14px 0;border-top:1px solid var(--line)}.skills b{display:block;font-weight:600}
+</style>
+<section class="band field" id="experience"><div class="in">
+<h2>Experience</h2>
+<div class="two"><div>
+<h3 class="sub">Research</h3>
+<div class="job" id="nust"><h3>Research Assistant</h3><div><a href="https://nust.edu.pk">National University of Sciences and Technology (NUST)</a>, Islamabad</div><div class="soft">May to August 2026</div><ul><li>Worked with a faculty member on hallucination, false-premise acceptance and abstention when LLMs are used to verify misinformation.</li><li>The resulting paper is under review at an international conference.</li></ul></div>
+<h3 class="sub" style="margin-top:26px">Industry</h3>
+<div class="job"><h3>Full Stack Developer and SEO Specialist</h3><div><a href="https://savvital.us">Savvital</a>, United States (remote)</div><div class="soft">November 2024 to present</div><ul><li>Develop and maintain frontend and backend web systems, and support technical implementation for the business.</li><li>Analyse website and user-behaviour data and apply data-driven optimisation.</li><li>Work across technical, content and analytics functions.</li></ul></div>
+<div class="job"><h3>Web Developer and Backend SEO Expert</h3><div><a href="https://www.creative-n.com">Creative Networks</a>, United Kingdom (remote)</div><div class="soft">January 2022 to November 2024</div><ul><li>Developed and maintained websites and web-based systems, including backend implementation.</li><li>Ran technical SEO audits, competitor analysis and performance monitoring for client websites.</li></ul></div>
+<div class="job"><h3>Search Engine Optimisation Expert</h3><div>Egloblex, Pakistan</div><div class="soft">October 2019 to February 2022</div><ul><li>Developed SEO strategies and used search, traffic and user-behaviour analytics to find opportunities.</li></ul></div>
+</div><div class="skills">
+<h3 class="sub">Technical skills</h3>
+<div><b>LLMs and NLP</b>Prompting and evaluation, parameter-efficient fine-tuning (QLoRA), transformers, BERTopic</div>
+<div><b>Machine learning</b>PyTorch, deep learning, LSTM, attention mechanisms, graph transformers, clustering, ablation studies</div>
+<div><b>Networks and analytics</b>NetworkX, community detection, modularity analysis, AT Protocol data, Google Analytics, Power BI, Tableau</div>
+<div><b>Programming and data</b>Python, R, C++, MATLAB, SQL/MySQL, Pandas, NumPy</div>
+<div><b>Systems and engineering</b>Full-stack and backend web development, JavaScript, RF mesh networking (XBee), Bluetooth, Android integration</div>
+</div></div></div></section>
+
+<section class="band" id="education"><div class="in">
+<h2>Education</h2>
+<div class="two"><div>
+<div class="job"><h3>MSc Computer Science</h3><div><a href="https://skt.umt.edu.pk">University of Management and Technology</a>, Sialkot</div><div class="soft">April 2025 to January 2027 (expected)</div><p style="margin-top:8px">CGPA 4.00 out of 4.00.</p></div>
+<div class="job"><h3>BSc Electrical (Telecommunication) Engineering</h3><div><a href="https://nust.edu.pk">National University of Sciences and Technology (NUST)</a>, Islamabad</div><div class="soft">September 2015 to June 2019</div><p style="margin-top:8px">My final-year project, COMET, was an off-grid communication device that works without cellular or internet coverage. It paired XBee radio mesh networking with an Android app and was field-tested at up to 10 km.</p></div>
+</div><div class="skills">
+<h3 class="sub">Honours and leadership</h3>
+<div><b>Winner, Finding Innovative and Creative Solutions (FICS)</b>NUST, 2019</div>
+<div><b>Nominated for the Rector’s Gold Medal</b>For COMET, NUST, 2019</div>
+<div><b>Chair, IEEE Women in Engineering</b>NUST Section, 2018–2019</div>
+<div><b>Prime Minister Merit-Based Laptop Scheme</b>Government of Pakistan, 2018</div>
+<div><b>Best English Writer</b>Literacy and Debating Society, NUST, 2017</div>
+<div><b>Merit-based scholarship</b>Government of Pakistan, 2015; half of tuition throughout the BSc</div>
+<div><b>Volunteer with Azad Pakistan since 2010</b>Flood-relief fundraising (2010, 2018, 2022) and community awareness camps</div>
+<div><b>General Secretary</b>NUST Community Service Society</div>
+</div></div></div></section>
+
+<style>
+.away{background:#f3b59f;color:#2a1220;padding-bottom:0}.away p{font:400 clamp(21px,2.7vw,30px)/1.4 Literata,Georgia,serif;max-width:32em}
+.away svg{display:block;width:calc(100% + 2*max(5vw,18px));margin:10px calc(-1*max(5vw,18px)) 0;height:clamp(190px,27vw,360px)}
+footer{background:#321a3c;color:var(--on)}footer a{color:#ffc3d3}footer .mail{font:500 clamp(21px,3.6vw,38px)/1.3 Literata,Georgia,serif;overflow-wrap:anywhere}
+</style>
+<section class="band away" id="interests"><div class="in"><h2>Away from the screen</h2>
+<p>I love reading books and travelling, and I have a lasting interest in European history.</p></div>
+<svg viewBox="0 0 1200 330" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of an old European river city with a stone bridge, domes and spires at sunset">
+<circle cx="880" cy="120" r="62" fill="#fff0d8"/>
+<path d="M-400 210Q-150 130 100 190T520 170T900 190T1600 150V330H-400Z" fill="#e2917f"/>
+<g fill="#b4586a"><path d="M-400 225H60V180l22-34 22 34v45h70v-60h60v60h40v-40l30-22 30 22v40h60V150q0-46 46-50V78h6v22q46 4 46 50v75h70v-52h56v52h50v-95l18-60 18 60v95h60v-40h70v40h60v-62l34-26 34 26v62h60V170h50v55h500v60H-400Z"/></g>
+<path d="M390 150q0-46 46-50v125h-46Z" fill="#cf7478"/><path d="M712 130l18-60v155h-18Z" fill="#cf7478"/>
+<g fill="#f8cf9a"><path d="M190 180h9v14h-9zM212 180h9v14h-9zM300 190h9v14h-9zM410 170h9v18h-9zM430 170h9v18h-9zM450 170h9v18h-9zM575 188h9v14h-9zM600 188h9v14h-9z"/></g>
+<path d="M-400 262H1600V330H-400Z" fill="#6d3457"/>
+<path fill-rule="evenodd" fill="#321a3c" d="M-400 222H1600V330H-400ZM30 330v-32a65 58 0 0 1 130 0v32ZM200 330v-38a75 56 0 0 1 150 0v38ZM390 330v-42a82 54 0 0 1 164 0v42ZM594 330v-42a82 54 0 0 1 164 0v42ZM798 330v-38a75 56 0 0 1 150 0v38ZM988 330v-32a65 58 0 0 1 130 0v32ZM-160 330v-32a65 58 0 0 1 130 0v32ZM1160 330v-32a65 58 0 0 1 130 0v32Z"/>
+<path d="M-400 218H1600v7H-400Z" fill="#ff9d85"/>
+<g stroke="#321a3c" stroke-width="4" fill="#fff0d8"><path d="M180 220v-38M370 220v-38M574 220v-38M778 220v-38M968 220v-38"/><circle cx="180" cy="178" r="7"/><circle cx="370" cy="178" r="7"/><circle cx="574" cy="178" r="7"/><circle cx="778" cy="178" r="7"/><circle cx="968" cy="178" r="7"/></g>
+</svg></section>
+<footer class="band" id="contact"><div class="in"><h2>Get in touch</h2>
+<p>Write to me about research, collaboration or any of the papers above.</p>
+<p class="mail"><a href="mailto:noorulainliaqat96@gmail.com">noorulainliaqat96@gmail.com</a></p>
+<p>Islamabad, Pakistan</p></div></footer>
+
+<script src="network.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const C=['#8fb4f0','#d9c8e6','#c58bd8','#f5cf72','#ff7a66','#7fd6cd','#8d7696'];
+const T=['Community 1','Community 2','Community 3','Community 4','Community 5','Community 6'];
+const about=['1,083 accounts, the largest group. 58.1% lean in favour of Mamdani and 0.6% against.','923 accounts. 63.8% lean in favour and 2.6% against.','322 accounts that talk more about the records of Adams and Cuomo than the rest. 59.0% lean in favour.','320 accounts. 60.0% lean in favour and 0.9% against.','56 accounts, and the only community where opposition leads: 48.2% lean against and 12.5% in favour. Israel/Palestine is its most distinctive topic.','19 accounts with more emphasis on socialism and the left. Most, 73.7%, lean neither way.'];
+const all='From my MSc thesis: 2,723 Bluesky accounts that discussed the 2025 New York mayoral election, linked when the same people repost them. Colours are communities. Select one to see who is in it.';
+let on=-1;
+const cv=$('net'),g=cv.getContext('2d');
+function draw(){
+  const w=cv.clientWidth,h=cv.clientHeight,r=Math.min(devicePixelRatio||1,2);if(!w)return;
+  cv.width=w*r;cv.height=h*r;const s=Math.min(w/1020,h/(NET.h+20)),ox=(w-1000*s)/2,oy=(h-NET.h*s)/2;
+  g.setTransform(r*s,0,0,r*s,r*ox,r*oy);
+  const n=NET.nodes,l=NET.links;
+  for(const c of [6,0,1,2,3,5,4]){
+    g.beginPath();
+    for(let i=0;i<l.length;i+=3)if(l[i+2]===c){const a=n[l[i]],b=n[l[i+1]];g.moveTo(a[1],a[2]);g.lineTo(b[1],b[2])}
+    g.strokeStyle=C[c];g.lineWidth=c===4?1.6:1;g.globalAlpha=on<0?(c===4?.5:c===6?.1:.13):on===c?.4:.03;g.stroke();
+  }
+  for(const p of [...n].sort((a,b)=>(a[0]===on)-(b[0]===on))){
+    g.globalAlpha=on<0||on===p[0]?.95:.14;g.fillStyle=C[p[0]];g.beginPath();g.arc(p[1],p[2],p[3]*.24+(p[0]===4?2:.6),0,7);g.fill();
+  }
+}
+function pick(i){on=i===on?-1:i;$('cap').textContent=on<0?all:T[on]+': '+about[on];[...$('keys').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===on));draw()}
+$('keys').innerHTML=T.map((t,i)=>`<button id="k${i}" aria-pressed="false" aria-label="${t}"><i style="background:${C[i]}"></i>${i+1}</button>`).join('');
+[...$('keys').children].forEach((b,i)=>b.onclick=()=>pick(i));
+$('cap').textContent=all;
+const ro=new ResizeObserver(draw);ro.observe(cv);
+
+$('bars').innerHTML=[['Minimal instructions',.239],['Detailed instructions',.503],['Detailed instructions and examples',.510],['Fine-tuned on 700 posts',.784]].map(([t,v],i)=>`<div class="bar${i===3?' hot':''}"><span>${t}</span><i style="width:${v*100}%"></i><b>${v.toFixed(3)}</b></div>`).join('');
+
+const bib=`@inproceedings{liaqat2026realtime,
+  author    = {Liaqat, Noor Ul Ain and Wasim, Muhammad},
+  title     = {Real-Time Adaptation and Continuous Learning in {LLMs}: A Systematic Review},
+  booktitle = {2026 International Conference on Information Science and Communication Technology (ICISCT)},
+  year      = {2026},
+  pages     = {1--5},
+  publisher = {IEEE},
+  doi       = {10.1109/ICISCT67740.2026.11576484}
+}`;
+$('bib').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(bib);b.textContent='Copied'}catch{b.textContent='Copy was blocked by the browser'}setTimeout(()=>b.textContent='Copy BibTeX',2000)};
+}
+</script>
+</body>
+</html>
